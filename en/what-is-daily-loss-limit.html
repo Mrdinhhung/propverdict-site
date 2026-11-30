@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Is a Daily Loss Limit in Prop Trading? (2026) | PropVerdict</title>
+<meta name="description" content="What a Daily Loss Limit is, how prop firms calculate the reference point (starting balance vs. intraday equity), reset times, and why it's a common reason for failing a challenge even when the day ends in profit.">
+<link rel="canonical" href="https://propverdict.io/en/what-is-daily-loss-limit.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/daily-loss-limit-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/what-is-daily-loss-limit.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/daily-loss-limit-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is a Daily Loss Limit in Prop Trading?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When does the Daily Loss Limit reset?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on the firm, but the reset is usually 00:00 UTC, or sometimes a different fixed time (for example 20:55 UTC at some firms). Traders need to confirm the exact reset time and timezone for their firm, since an order opened near the reset boundary can be counted toward the previous or the next trading day depending on the system." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can a trader fail the Daily Loss Limit even if the day closes in profit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Because many firms calculate the Daily Loss Limit against equity at every moment of the day (including floating profit/loss from open positions), not just the balance locked in at day's end. If equity touches the maximum loss threshold even briefly during the day, the account can be closed immediately, regardless of whether the position later recovers into profit." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Prop Firm Reviews</a>
+      <a href="what-is-prop-trading.html">Knowledge</a>
+      <a href="index.html#about">About</a>
+      <a href="/daily-loss-limit-la-gi.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','vi')">VI</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>What Is a Daily Loss Limit in Prop Trading?</h1>
+  <p class="muted">Updated: Nov 30, 2026 · PropVerdict</p>
+
+  <p>A <strong>Daily Loss Limit</strong> (also called Daily Drawdown) is the maximum loss an account is allowed to take within a single trading day, measured against a reset point specific to each prop firm. It's a risk rule that runs alongside Max Drawdown (the overall loss cap), and it's one of the most common reasons traders get closed out "unexpectedly" — because this limit is measured per <em>day</em>, not per trade or per week.</p>
+
+  <h2>What reference point is the Daily Loss Limit measured against?</h2>
+  <p>The two most common calculation methods across firms:</p>
+  <ul>
+    <li><strong>Based on starting balance:</strong> the maximum loss threshold is fixed from the balance at the reset time and doesn't move during the day, regardless of whether open positions are floating in profit or loss.</li>
+    <li><strong>Based on equity at any point during the day:</strong> the threshold is compared against the highest equity reached or current equity, including floating profit/loss from open trades — this method is stricter, since a position that was floating a large profit and then reverses can push the account past the daily loss threshold even if the closed balance at end of day is still positive.</li>
+  </ul>
+  <p>In practice, many firms publish the Daily Loss Limit as "X% of equity at reset," where X commonly ranges from 2% to 5% depending on the challenge plan (lower-risk/Lite plans tend to use a smaller X; more flexible/Swing plans tend to allow a larger X but trade off other perks).</p>
+
+  <h2>Reset times differ between firms</h2>
+  <p>There's no single standard reset time for the Daily Loss Limit: most firms use <strong>00:00 UTC</strong>, but some use a different time (for example 20:55 UTC, or their broker partner's own server time). If a trader opens a position near the reset boundary, that trade may get counted into the "day" before or after depending on how the system logs it — this is a common point of dispute in payout disagreements, so traders should read the exact "Daily Loss Limit" or "Challenge Rules" section published by each firm before trading close to the reset time.</p>
+
+  <h2>How is Daily Loss Limit different from Max Drawdown (Max Loss)?</h2>
+  <p>Daily Loss Limit only caps losses within a single trading day and resets every new day. Max Drawdown (or Max Loss) caps total losses measured from the starting balance (or, under a trailing model, from the highest equity ever reached), applying for the entire lifetime of the account with no daily reset. An account can breach the Daily Loss Limit while its cumulative loss since day one is still far from the Max Drawdown threshold — and conversely, an account that never loses more than X%/day can still fail if losses accumulate over time past the Max Drawdown limit.</p>
+
+  <h2>Why the Daily Loss Limit catches so many traders off guard</h2>
+  <ul>
+    <li>Traders are used to tracking risk by "end-of-day balance," while the firm actually measures against real-time equity (including open positions) — that mismatch is a frequent, unintentional breach.</li>
+    <li>Not knowing the firm's exact reset time leads to miscounting which "trading day" a position belongs to, especially for overnight trades near the UTC 00:00 boundary.</li>
+    <li>Opening several large positions at once without calculating the total possible loss if every position hits its stop-loss on the same day.</li>
+  </ul>
+
+  <h2>What to check before buying a challenge</h2>
+  <p>Before purchasing a challenge at any prop firm, verify: whether the Daily Loss Limit is measured against starting balance or real-time equity, the exact reset time (and its timezone), the specific percentage for the plan being bought, and whether the rule changes between the evaluation phase and the funded phase. PropVerdict lists these exact parameters in each firm review — for example, several firms PropVerdict has recently reviewed calculate it "against equity at the 00:00 UTC reset, including open positions."</p>
+
+  <p>See also: <a href="what-is-drawdown.html">What Is Drawdown in Prop Trading?</a> · <a href="what-is-prop-trading.html">What Is Prop Trading?</a> · <a href="consistency-rule-explained.html">What Is the Consistency Rule?</a> · <a href="reviews.html">PropVerdict's list of prop firm reviews</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Site under active development.</p>
+  </div>
+</footer>
+</body>
+</html>
