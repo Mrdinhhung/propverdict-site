@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Loss Limit (Giới Hạn Lỗ Ngày) Trong Prop Trading Là Gì? (2026) | PropVerdict</title>
+<meta name="description" content="Daily Loss Limit là gì, cách các sàn quỹ tính mốc tham chiếu (balance đầu ngày hay equity cao nhất trong ngày), múi giờ reset và vì sao đây là lý do fail tài khoản phổ biến dù số dư cuối ngày vẫn dương.">
+<link rel="canonical" href="https://propverdict.io/daily-loss-limit-la-gi.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/daily-loss-limit-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/what-is-daily-loss-limit.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/daily-loss-limit-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Daily Loss Limit (Giới Hạn Lỗ Ngày) Trong Prop Trading Là Gì?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Daily Loss Limit reset vào lúc nào?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tùy sàn, mốc reset thường là 00:00 UTC hoặc một giờ cố định khác (ví dụ 20:55 UTC ở một số sàn). Trader cần xác định đúng múi giờ reset của sàn mình giao dịch, vì một lệnh mở gần mốc reset có thể bị tính vào ngày hôm trước hoặc hôm sau tùy hệ thống." }
+    },
+    {
+      "@type": "Question",
+      "name": "Vì sao số dư cuối ngày vẫn dương mà vẫn fail Daily Loss Limit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Vì nhiều sàn tính Daily Loss Limit theo equity tại mọi thời điểm trong ngày (bao gồm lợi nhuận/lỗ đang mở), không chỉ số dư đã chốt lúc cuối ngày. Nếu equity chạm ngưỡng lỗ tối đa dù chỉ trong tích tắc giữa ngày, tài khoản có thể bị đóng ngay, bất kể sau đó lệnh có quay lại dương hay không."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="reviews.html">Đánh giá sàn quỹ</a>
+      <a href="prop-trading-la-gi.html">Kiến thức</a>
+      <a href="index.html#about">Giới thiệu</a>
+      <a href="/en/what-is-daily-loss-limit.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','en')">EN</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>Daily Loss Limit (Giới Hạn Lỗ Ngày) Trong Prop Trading Là Gì?</h1>
+  <p class="muted">Cập nhật: 30/11/2026 · PropVerdict</p>
+
+  <p><strong>Daily Loss Limit</strong> (còn gọi là Daily Drawdown) là mức lỗ tối đa một tài khoản được phép chịu trong một ngày giao dịch, tính theo giờ reset riêng của từng sàn quỹ. Đây là quy tắc quản trị rủi ro áp dụng song song với Max Drawdown (giới hạn lỗ tổng), và là một trong những nguyên nhân khiến trader bị đóng tài khoản một cách "bất ngờ" nhất — vì giới hạn này tính theo <em>ngày</em>, không phải theo lệnh hay theo tuần.</p>
+
+  <h2>Mốc tham chiếu để tính Daily Loss Limit</h2>
+  <p>Hai cách tính phổ biến nhất giữa các sàn quỹ:</p>
+  <ul>
+    <li><strong>Theo balance (số dư) đầu ngày:</strong> ngưỡng lỗ tối đa được tính cố định dựa trên số dư tại giờ reset, không đổi trong suốt ngày đó dù lệnh đang mở lãi hay lỗ.</li>
+    <li><strong>Theo equity (vốn chủ sở hữu) tại mọi thời điểm trong ngày:</strong> ngưỡng được so với điểm equity cao nhất hoặc equity hiện tại, bao gồm cả lãi/lỗ của lệnh đang mở — cách tính này chặt hơn, vì một lệnh đang lãi lớn rồi đảo chiều có thể khiến tài khoản chạm ngưỡng lỗ ngày dù số dư đã chốt (balance) cuối ngày vẫn dương.</li>
+  </ul>
+  <p>Ví dụ thực tế: nhiều sàn công bố Daily Loss Limit là "X% của equity tại giờ reset", trong đó X dao động phổ biến từ 2% đến 5% tùy gói challenge (gói rủi ro thấp/Lite thường có X nhỏ hơn, gói Swing/linh hoạt hơn thường có X lớn hơn nhưng đổi lại ít ưu đãi khác).</p>
+
+  <h2>Giờ reset khác nhau giữa các sàn</h2>
+  <p>Giờ reset Daily Loss Limit không thống nhất: phần lớn sàn dùng <strong>00:00 UTC</strong>, nhưng một số sàn dùng giờ khác (ví dụ 20:55 UTC hoặc theo giờ server riêng của broker đối tác). Nếu trader mở lệnh gần mốc giờ reset, lệnh đó có thể được tính vào "ngày" trước hoặc sau tùy hệ thống ghi nhận — đây là điểm dễ gây tranh cãi khi có tranh chấp payout, nên trader cần đọc kỹ phần "Daily Loss Limit" hoặc "Challenge Rules" công bố chính thức của từng sàn trước khi giao dịch sát giờ reset.</p>
+
+  <h2>Daily Loss Limit khác Max Drawdown (Max Loss) thế nào?</h2>
+  <p>Daily Loss Limit chỉ giới hạn mức lỗ trong phạm vi MỘT ngày giao dịch và reset lại mỗi ngày mới. Max Drawdown (hay Max Loss) giới hạn tổng mức lỗ tính từ vốn ban đầu (hoặc equity cao nhất từng đạt — với mô hình trailing), áp dụng cho toàn bộ thời gian tài khoản còn hoạt động, không reset theo ngày. Một tài khoản có thể vi phạm Daily Loss Limit dù tổng lỗ từ đầu challenge vẫn còn cách xa mức Max Drawdown — và ngược lại, một tài khoản không bao giờ lỗ quá X%/ngày vẫn có thể fail nếu lỗ dồn tích theo thời gian vượt Max Drawdown.</p>
+
+  <h2>Vì sao Daily Loss Limit khiến nhiều trader fail bất ngờ</h2>
+  <ul>
+    <li>Trader quen quản lý rủi ro theo "số dư cuối ngày" trong khi sàn tính theo equity thời điểm (bao gồm lệnh đang mở) — chênh lệch này dễ gây vi phạm không lường trước.</li>
+    <li>Không xác định đúng giờ reset của sàn, dẫn đến tính nhầm "ngày giao dịch" khi mở lệnh xuyên đêm hoặc gần mốc UTC 00:00.</li>
+    <li>Mở nhiều lệnh cùng lúc với khối lượng lớn mà không tính trước tổng lỗ tối đa có thể xảy ra nếu toàn bộ lệnh cùng chạm stop-loss trong một ngày.</li>
+  </ul>
+
+  <h2>Cách kiểm tra trước khi đăng ký challenge</h2>
+  <p>Trước khi mua challenge ở bất kỳ sàn quỹ nào, nên xác minh: Daily Loss Limit tính theo balance hay equity tại mọi thời điểm, giờ reset chính xác (và theo múi giờ nào), mức % cụ thể cho gói mình chọn, và quy tắc có thay đổi giữa giai đoạn đánh giá và giai đoạn funded hay không. PropVerdict liệt kê cụ thể các thông số này trong từng bài đánh giá sàn quỹ, ví dụ cách tính "theo equity tại giờ reset 00:00 UTC, bao gồm lệnh đang mở" ở nhiều sàn PropVerdict đã kiểm tra gần đây.</p>
+
+  <p>Xem thêm: <a href="drawdown-la-gi.html">Drawdown Trong Prop Trading Là Gì?</a> · <a href="prop-trading-la-gi.html">Prop Trading Là Gì?</a> · <a href="loi-thuong-gap-fail-challenge.html">7 Lỗi Thường Gặp Khiến Trader Fail Challenge</a> · <a href="consistency-rule-la-gi.html">Consistency Rule Là Gì?</a> · <a href="reviews.html">Danh sách đánh giá sàn quỹ tại PropVerdict</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Nội dung đang được xây dựng.</p>
+  </div>
+</footer>
+</body>
+</html>
