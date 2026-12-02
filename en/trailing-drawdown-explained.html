@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Is Trailing Drawdown in Prop Trading? (2026) | PropVerdict</title>
+<meta name="description" content="What Trailing Drawdown is, how it differs from Static Drawdown, how the loss threshold 'trails' the highest equity reached, when it locks in place, and why it's a common cause of unexpected breaches even on a profitable trade.">
+<link rel="canonical" href="https://propverdict.io/en/trailing-drawdown-explained.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/trailing-drawdown-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/trailing-drawdown-explained.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/trailing-drawdown-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is Trailing Drawdown in Prop Trading?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is Trailing Drawdown different from Static Drawdown?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Static Drawdown is fixed from the start, measured against the starting balance, and never moves for the life of the account. Trailing Drawdown 'trails' the highest equity or balance ever reached, meaning the loss threshold keeps rising as the account becomes more profitable, which shrinks the real safety margin over time." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Trailing Drawdown ever stop moving?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on the firm. Many firms define a point where the threshold locks in place, for example once the account reaches the starting balance plus a small amount, or once the evaluation's profit target is reached. After that point, the drawdown behaves like a Static Drawdown. Other firms or platforms let the threshold keep trailing indefinitely, so traders need to read each firm's specific rule." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Prop Firm Reviews</a>
+      <a href="what-is-prop-trading.html">Knowledge</a>
+      <a href="index.html#about">About</a>
+      <a href="/trailing-drawdown-la-gi.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','vi')">VI</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>What Is Trailing Drawdown in Prop Trading?</h1>
+  <p class="muted">Updated: Dec 2, 2026 · PropVerdict</p>
+
+  <p><strong>Trailing Drawdown</strong> is a way of calculating the maximum loss threshold (Max Drawdown) that "trails" the highest equity or balance the account has ever reached, instead of staying fixed from the starting balance the way a Static Drawdown does. In plain terms: every time the account sets a new, higher profit high, the drawdown floor is pulled up with it, which shrinks the safety margin below current equity. This mechanic is especially common at futures prop firms (many offer a "Trailing Threshold" plan).</p>
+
+  <h2>How does Trailing Drawdown differ from Static Drawdown?</h2>
+  <ul>
+    <li><strong>Static Drawdown (fixed):</strong> the maximum loss threshold is calculated once, against the starting balance, and never changes for the life of the account — even after large gains, the floor stays where it started.</li>
+    <li><strong>Trailing Drawdown (trailing):</strong> the threshold is continuously recalculated against the highest equity/balance ever reached (the High-Water Mark), so every additional gain pulls the floor up too, narrowing the gap between current equity and the breach line.</li>
+  </ul>
+
+  <h2>Two ways to measure Trailing Drawdown: real-time or end-of-day</h2>
+  <p>Even within Trailing Drawdown, firms measure it differently:</p>
+  <ul>
+    <li><strong>Real-time (Intraday) Trailing:</strong> the threshold follows equity at every moment, including floating profit/loss from open (unrealized) positions. A position that was floating a large profit and then reverses can cause the threshold to have "trailed up" to the peak and then trigger a breach the moment price turns, even before the trader locks in any profit.</li>
+    <li><strong>End of Day (EOD) Trailing:</strong> the threshold is recalculated only once per day, usually at market close, and then applies as a fixed value for the next session. Intraday swings don't change it immediately, as long as the closing equity doesn't breach it.</li>
+  </ul>
+  <p>Real-time measurement is generally stricter since it reacts instantly to intraday swings, while EOD allows larger intraday moves as long as the end-of-day result stays safe.</p>
+
+  <h2>When does Trailing Drawdown stop moving (lock in)?</h2>
+  <p>Many firms define a point where the trailing threshold stops moving and becomes fixed, usually once the account reaches the starting balance plus a small buffer (e.g. +$100), or once the evaluation's profit target has been hit. After that point, the mechanic behaves just like a Static Drawdown. Not every firm or platform applies a lock-in point, though — some let the threshold keep trailing indefinitely against the highest equity ever reached for as long as the account stays active.</p>
+
+  <h2>Why Trailing Drawdown catches so many traders off guard</h2>
+  <ul>
+    <li>Traders track their closed balance, while the trailing threshold (especially the real-time version) is measured against equity that includes open positions — that gap is easy to miss.</li>
+    <li>After a strong winning streak, the drawdown floor gets pulled up significantly, leaving a thinner safety buffer than the trader assumes, even while the absolute balance keeps rising.</li>
+    <li>Not knowing whether an account uses real-time or EOD trailing leads to mismatched risk management, for example holding an overnight position sized for an EOD account while the account actually uses real-time trailing.</li>
+  </ul>
+
+  <h2>What to check before buying a challenge that uses Trailing Drawdown</h2>
+  <p>Before purchasing, confirm: whether the threshold is Trailing or Static, if Trailing then whether it's measured in real time or end-of-day, what point (if any) locks the threshold in place, and whether the rule differs between the evaluation stage and the funded stage. Some futures prop firms, for example, publish both an Intraday Trailing and an EOD Trailing option for the exact same drawdown dollar amount, letting traders pick based on their own trading style.</p>
+
+  <p>See also: <a href="what-is-drawdown.html">What Is Drawdown in Prop Trading?</a> · <a href="what-is-minimum-trading-days.html">What Are Minimum Trading Days?</a> · <a href="what-is-futures-prop-trading.html">What Is Futures Prop Trading?</a> · <a href="apextraderfunding-review.html">Apex Trader Funding Review</a> · <a href="reviews.html">PropVerdict's list of prop firm reviews</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Site under active development.</p>
+  </div>
+</footer>
+</body>
+</html>
