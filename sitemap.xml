@@ -248,4 +248,28 @@
     <loc>https://propverdict.io/en/what-is-minimum-trading-days.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://propverdict.io/apextraderfunding-review.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/apextraderfunding-review.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/trailing-drawdown-la-gi.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/trailing-drawdown-explained.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/phi-reset-la-gi.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/reset-fee-explained.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>

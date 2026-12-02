@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trailing Drawdown Trong Prop Trading Là Gì? (2026) | PropVerdict</title>
+<meta name="description" content="Trailing Drawdown là gì, khác gì Static Drawdown, cách ngưỡng lỗ 'trôi' theo equity cao nhất, khi nào ngưỡng dừng trôi (khóa cứng), và vì sao đây là lý do khiến trader bị breach dù lệnh đang có lãi.">
+<link rel="canonical" href="https://propverdict.io/trailing-drawdown-la-gi.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/trailing-drawdown-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/trailing-drawdown-explained.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/trailing-drawdown-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Trailing Drawdown Trong Prop Trading Là Gì?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Trailing Drawdown khác Static Drawdown thế nào?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Static Drawdown cố định ngay từ đầu, tính trên số dư ban đầu, không đổi suốt thời gian giao dịch. Trailing Drawdown 'trôi' theo (bám đuổi) mức equity hoặc số dư cao nhất từng đạt được, nghĩa là ngưỡng lỗ tối đa càng cao hơn khi tài khoản sinh lời, khiến vùng an toàn thực tế bị thu hẹp lại theo thời gian." }
+    },
+    {
+      "@type": "Question",
+      "name": "Trailing Drawdown có dừng trôi khi nào không?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tùy sàn. Nhiều sàn quy định ngưỡng dừng trôi ('khóa cứng') khi tài khoản đạt một mốc cụ thể, ví dụ Số dư khởi điểm cộng thêm một khoản nhỏ, hoặc khi đạt Target Profit của giai đoạn đánh giá. Sau mốc đó, ngưỡng drawdown trở thành cố định như Static Drawdown. Một số sàn/nền tảng khác lại để ngưỡng tiếp tục trôi không giới hạn, trader cần đọc kỹ quy tắc cụ thể của từng sàn." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="reviews.html">Đánh giá sàn quỹ</a>
+      <a href="prop-trading-la-gi.html">Kiến thức</a>
+      <a href="index.html#about">Giới thiệu</a>
+      <a href="/en/trailing-drawdown-explained.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','en')">EN</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>Trailing Drawdown Trong Prop Trading Là Gì?</h1>
+  <p class="muted">Cập nhật: 02/12/2026 · PropVerdict</p>
+
+  <p><strong>Trailing Drawdown</strong> là cơ chế tính giới hạn lỗ tối đa (Max Drawdown) theo kiểu "trôi" (bám đuổi) mức equity hoặc số dư cao nhất mà tài khoản từng đạt được, thay vì cố định ngay từ số dư ban đầu như mô hình Static Drawdown. Nói đơn giản: mỗi khi tài khoản lập một mốc lợi nhuận mới cao hơn, ngưỡng drawdown cũng được kéo lên theo, khiến "vùng an toàn" phía dưới bị thu hẹp lại tương ứng. Đây là cơ chế đặc biệt phổ biến ở các sàn quỹ futures (ví dụ các gói Trailing Threshold tại nhiều sàn futures prop trading).</p>
+
+  <h2>Trailing Drawdown khác Static Drawdown thế nào?</h2>
+  <ul>
+    <li><strong>Static Drawdown (cố định):</strong> ngưỡng lỗ tối đa được tính một lần, dựa trên số dư ban đầu, và không đổi trong suốt quá trình giao dịch — dù tài khoản có lãi lớn, ngưỡng đáy vẫn giữ nguyên vị trí ban đầu.</li>
+    <li><strong>Trailing Drawdown (trôi theo):</strong> ngưỡng lỗ tối đa được tính lại liên tục dựa trên mức equity/số dư cao nhất từng đạt được (High-Water Mark), nên khi tài khoản lãi thêm, ngưỡng đáy cũng dịch lên theo, thu hẹp khoảng cách giữa equity hiện tại và ngưỡng breach.</li>
+  </ul>
+
+  <h2>Hai cách đo Trailing Drawdown: theo thời gian thực hay cuối ngày</h2>
+  <p>Ngay trong nhóm Trailing Drawdown, cách đo cũng khác nhau giữa các sàn:</p>
+  <ul>
+    <li><strong>Trailing theo thời gian thực (Intraday/Real-time Trailing):</strong> ngưỡng bám theo equity tại mọi thời điểm, bao gồm cả lãi/lỗ của lệnh đang mở (chưa chốt). Một lệnh đang lãi lớn rồi đảo chiều có thể khiến ngưỡng drawdown "đuổi theo" lúc lãi cao nhất rồi gây breach ngay khi giá quay đầu, dù trader chưa kịp chốt lời.</li>
+    <li><strong>Trailing cuối ngày (End of Day/EOD Trailing):</strong> ngưỡng chỉ được tính lại một lần mỗi ngày, thường vào giờ đóng phiên, và áp dụng cố định cho phiên kế tiếp. Biến động trong ngày không làm thay đổi ngưỡng ngay lập tức, miễn equity lúc đóng phiên không vi phạm.</li>
+  </ul>
+  <p>Cách đo real-time nhìn chung chặt hơn vì phản ứng ngay với biến động trong ngày, còn cách đo EOD cho phép dao động trong phiên lớn hơn miễn kết quả cuối ngày an toàn.</p>
+
+  <h2>Khi nào Trailing Drawdown dừng "trôi" (khóa cứng)?</h2>
+  <p>Nhiều sàn quy định một mốc để ngưỡng trailing dừng di chuyển và trở thành cố định, thường là khi tài khoản đạt Số dư khởi điểm cộng thêm một khoản nhỏ (ví dụ +$100), hoặc khi đạt đủ Target Profit ở giai đoạn đánh giá. Sau mốc này, cơ chế vận hành giống Static Drawdown. Tuy nhiên không phải sàn/nền tảng nào cũng áp dụng mốc khóa — một số nơi để ngưỡng tiếp tục trôi không giới hạn theo equity cao nhất trong suốt thời gian tài khoản còn hoạt động.</p>
+
+  <h2>Vì sao Trailing Drawdown khiến nhiều trader bị breach bất ngờ</h2>
+  <ul>
+    <li>Trader chỉ theo dõi số dư đã chốt, trong khi ngưỡng trailing (đặc biệt bản real-time) tính theo equity gồm cả lệnh đang mở — khoảng cách này dễ bị bỏ sót.</li>
+    <li>Sau một đợt lãi mạnh, ngưỡng drawdown bị kéo lên cao, khiến "khoảng đệm" an toàn còn lại mỏng hơn trader tưởng, dù số dư tuyệt đối vẫn đang tăng.</li>
+    <li>Không phân biệt rõ tài khoản mình dùng cơ chế trailing real-time hay EOD, dẫn đến quản trị rủi ro sai cách (ví dụ giữ lệnh qua đêm với mức rủi ro phù hợp cho EOD nhưng tài khoản lại dùng real-time).</li>
+  </ul>
+
+  <h2>Cách kiểm tra trước khi đăng ký challenge dùng Trailing Drawdown</h2>
+  <p>Trước khi mua, nên xác minh rõ: ngưỡng là Trailing hay Static, nếu Trailing thì đo theo real-time hay EOD, mốc nào khiến ngưỡng dừng trôi (nếu có), và quy tắc có khác nhau giữa giai đoạn đánh giá và giai đoạn đã funded hay không. Ví dụ, một số sàn futures prop trading công bố song song hai lựa chọn Intraday Trailing và EOD Trailing cho cùng một số tiền drawdown, để trader tự chọn theo phong cách giao dịch của mình.</p>
+
+  <p>Xem thêm: <a href="drawdown-la-gi.html">Drawdown Trong Prop Trading Là Gì?</a> · <a href="daily-loss-limit-la-gi.html">Daily Loss Limit Là Gì?</a> · <a href="futures-prop-trading-la-gi.html">Futures Prop Trading Là Gì?</a> · <a href="apextraderfunding-review.html">Review Apex Trader Funding</a> · <a href="reviews.html">Danh sách đánh giá sàn quỹ tại PropVerdict</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Nội dung đang được xây dựng.</p>
+  </div>
+</footer>
+</body>
+</html>
