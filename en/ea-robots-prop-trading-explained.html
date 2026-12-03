@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EAs/Trading Robots in Prop Trading: Allowed or Banned? (2026) | PropVerdict</title>
+<meta name="description" content="Are Expert Advisors (EAs) and trading robots allowed in a prop trading challenge? Common firm policies, fraud-flag risks, and what to check before running an EA on a challenge account.">
+<link rel="canonical" href="https://propverdict.io/en/ea-robots-prop-trading-explained.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/ea-robot-prop-trading-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/ea-robots-prop-trading-explained.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/ea-robot-prop-trading-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "EAs/Trading Robots in Prop Trading: Allowed or Banned?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are EAs/trading robots banned in prop trading challenges?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on the firm. Many prop firms now allow EAs as long as they follow the challenge's general rules, some allow them with conditions (banning latency arbitrage or running the same strategy across multiple accounts), and some plans or firms require fully manual trading. Always read the firm's Trading Rules/Prohibited Strategies section before running an EA." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is using an EA considered cheating?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Using an EA by itself isn't cheating if the firm permits it. The fraud risk comes from using an EA to exploit price feed errors, run latency-arbitrage strategies, or run the same strategy across multiple accounts simultaneously to boost the odds that at least one passes (account mirroring) — these are typically listed as prohibited strategies and can lead to account termination even after being funded." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Prop Firm Reviews</a>
+      <a href="what-is-prop-trading.html">Knowledge</a>
+      <a href="index.html#about">About</a>
+      <a href="/ea-robot-prop-trading-la-gi.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','vi')">VI</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>EAs/Trading Robots in a Prop Trading Challenge: Allowed or Banned?</h1>
+  <p class="muted">Updated: Dec 3, 2026 · PropVerdict</p>
+
+  <p>An <strong>EA (Expert Advisor)</strong>, also called a trading robot, is software that places buy/sell orders automatically according to a pre-programmed set of rules or an algorithm, usually running on MT4/MT5 or a firm's own proprietary platform. Whether an EA is allowed or banned in a prop trading challenge depends entirely on each firm's own policy — there's no single rule that applies across the whole industry.</p>
+
+  <h2>Why do so many prop firms have their own EA/robot policy?</h2>
+  <ul>
+    <li><strong>Latency arbitrage concerns:</strong> some EAs are designed to exploit the delay between a firm's own price feed and the real market price, profiting from a technical gap rather than genuine market analysis.</li>
+    <li><strong>"Account mirroring" fraud concerns:</strong> running the same EA or strategy across multiple challenge accounts at once to improve the odds that at least one of them passes — this is commonly listed as a prohibited practice.</li>
+    <li><strong>System load or high-frequency trading (HFT) concerns:</strong> EAs placing orders at very high frequency over short windows can be restricted separately to protect the firm's order-matching infrastructure.</li>
+  </ul>
+
+  <h2>Common EA/robot policy levels at prop firms</h2>
+  <ul>
+    <li><strong>Fully allowed:</strong> many modern forex/CFD firms permit EAs as long as the challenge's general rules (profit target, drawdown, daily loss limit, etc.) are followed, the same as manual trading.</li>
+    <li><strong>Allowed with conditions:</strong> specific strategies are banned, such as latency arbitrage, tick scalping below a minimum holding time, or running the same EA/strategy across multiple accounts at once.</li>
+    <li><strong>Fully banned:</strong> some plans or firms require fully manual trading and may audit order logs for signs of automated order placement.</li>
+  </ul>
+
+  <h2>The risk of running an EA without reading the rules closely</h2>
+  <p>If an EA is found to breach the list of prohibited strategies (for example latency arbitrage or account mirroring), the account can be flagged for fraud and terminated even after passing the challenge and reaching the funded stage — in that case, a pending payout can be withheld or forfeited while the firm audits the account.</p>
+
+  <h2>What to check before running an EA on a challenge account</h2>
+  <ul>
+    <li>Read the firm's official "Trading Rules"/"Prohibited Trading Strategies" section in full, not just a summarized FAQ.</li>
+    <li>Confirm the EA doesn't breach the firm's lot size, leverage, or order-frequency limits.</li>
+    <li>Check the firm's exact policy on running the same strategy across multiple accounts, if you're running more than one challenge at a time.</li>
+    <li>Check whether the policy differs between the evaluation stage and the funded stage, since some firms tighten the rules once an account is funded.</li>
+  </ul>
+
+  <p>See also: <a href="consistency-rule-explained.html">What Is the Consistency Rule?</a> · <a href="news-trading-rule-explained.html">What Is the News Trading Rule?</a> · <a href="what-is-drawdown.html">What Is Drawdown in Prop Trading?</a> · <a href="reviews.html">PropVerdict's list of prop firm reviews</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Site under active development.</p>
+  </div>
+</footer>
+</body>
+</html>
