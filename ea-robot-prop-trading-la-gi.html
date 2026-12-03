@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EA (Expert Advisor)/Robot Trong Prop Trading: Được Phép Hay Bị Cấm? (2026) | PropVerdict</title>
+<meta name="description" content="Dùng EA/robot giao dịch tự động trong challenge prop trading có bị cấm không, các mức quy định phổ biến tại sàn quỹ, rủi ro bị gắn cờ gian lận và những điều cần kiểm tra trước khi chạy EA.">
+<link rel="canonical" href="https://propverdict.io/ea-robot-prop-trading-la-gi.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/ea-robot-prop-trading-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/ea-robots-prop-trading-explained.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/ea-robot-prop-trading-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "EA (Expert Advisor)/Robot Trong Prop Trading: Được Phép Hay Bị Cấm?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dùng EA/robot trong challenge prop trading có bị cấm không?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tùy sàn. Nhiều sàn quỹ hiện cho phép dùng EA/robot miễn tuân thủ quy tắc chung của challenge, một số cho phép có điều kiện (cấm latency arbitrage, cấm chạy cùng chiến lược trên nhiều tài khoản), và một số gói/sàn yêu cầu giao dịch thủ công hoàn toàn. Cần đọc kỹ phần Trading Rules/Prohibited Strategies của từng sàn trước khi chạy EA." }
+    },
+    {
+      "@type": "Question",
+      "name": "Dùng EA có bị coi là gian lận không?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Bản thân việc dùng EA không phải gian lận nếu sàn cho phép. Rủi ro gian lận phát sinh khi EA được dùng để khai thác lỗi giá (price feed), chạy chiến lược latency arbitrage, hoặc chạy đồng thời trên nhiều tài khoản để tăng xác suất pass (account mirroring) — những hành vi này thường bị liệt vào danh sách chiến lược bị cấm và có thể dẫn tới hủy tài khoản kể cả sau khi đã funded." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="reviews.html">Đánh giá sàn quỹ</a>
+      <a href="prop-trading-la-gi.html">Kiến thức</a>
+      <a href="index.html#about">Giới thiệu</a>
+      <a href="/en/ea-robots-prop-trading-explained.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','en')">EN</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>EA (Expert Advisor)/Robot Trong Prop Trading Challenge: Được Phép Hay Bị Cấm?</h1>
+  <p class="muted">Cập nhật: 03/12/2026 · PropVerdict</p>
+
+  <p><strong>EA (Expert Advisor)</strong>, hay còn gọi là robot giao dịch, là phần mềm tự động đặt lệnh mua/bán theo một bộ quy tắc/thuật toán đã lập trình sẵn, thường chạy trên nền tảng MT4/MT5 hoặc các nền tảng giao dịch riêng của từng sàn. Việc được phép hay bị cấm dùng EA trong một challenge prop trading phụ thuộc hoàn toàn vào chính sách của từng sàn quỹ, không có quy tắc chung áp dụng cho toàn ngành.</p>
+
+  <h2>Vì sao nhiều sàn quỹ có quy định riêng cho EA/Robot?</h2>
+  <ul>
+    <li><strong>Lo ngại latency arbitrage:</strong> một số EA được thiết kế để khai thác độ trễ giữa nguồn giá (price feed) của sàn và giá thị trường thực, kiếm lợi từ chênh lệch kỹ thuật thay vì phân tích thị trường thật.</li>
+    <li><strong>Lo ngại gian lận "account mirroring":</strong> chạy cùng một EA/chiến lược đồng thời trên nhiều tài khoản challenge để tăng xác suất ít nhất một tài khoản pass, điều này thường bị liệt vào danh sách hành vi bị cấm.</li>
+    <li><strong>Lo ngại tải hệ thống hoặc giao dịch tốc độ cao (HFT):</strong> EA đặt lệnh với tần suất rất cao trong thời gian ngắn có thể bị giới hạn riêng để tránh ảnh hưởng tới hạ tầng khớp lệnh của sàn.</li>
+  </ul>
+
+  <h2>Các mức quy định EA/Robot phổ biến tại sàn quỹ</h2>
+  <ul>
+    <li><strong>Cho phép hoàn toàn:</strong> nhiều sàn forex/CFD hiện đại cho phép dùng EA miễn tuân thủ các quy tắc chung của challenge (profit target, drawdown, daily loss limit...) như giao dịch thủ công.</li>
+    <li><strong>Cho phép có điều kiện:</strong> cấm riêng một số chiến lược cụ thể như latency arbitrage, tick scalping dưới một ngưỡng thời gian giữ lệnh nhất định, hoặc cấm chạy cùng chiến lược/EA trên nhiều tài khoản cùng lúc.</li>
+    <li><strong>Cấm hoàn toàn:</strong> một số gói hoặc sàn yêu cầu giao dịch thủ công toàn bộ, có thể audit qua log lệnh để phát hiện dấu hiệu đặt lệnh tự động.</li>
+  </ul>
+
+  <h2>Rủi ro khi dùng EA mà không đọc kỹ quy tắc</h2>
+  <p>Nếu một EA bị xác định vi phạm danh sách chiến lược bị cấm (ví dụ latency arbitrage hoặc account mirroring), tài khoản có thể bị gắn cờ gian lận và hủy ngay cả khi đã pass challenge và đang ở giai đoạn funded — trong trường hợp này payout đang chờ xử lý có thể bị giữ lại hoặc mất trong lúc sàn audit.</p>
+
+  <h2>Trước khi chạy EA trên tài khoản challenge, cần kiểm tra gì</h2>
+  <ul>
+    <li>Đọc kỹ phần "Trading Rules"/"Prohibited Trading Strategies" công bố chính thức của sàn, không chỉ dựa vào FAQ tóm tắt.</li>
+    <li>Xác nhận EA có vi phạm giới hạn lot size, leverage hoặc tần suất đặt lệnh mà sàn quy định không.</li>
+    <li>Xác nhận rõ chính sách của sàn về việc chạy cùng chiến lược trên nhiều tài khoản (nếu trader có nhiều challenge cùng lúc).</li>
+    <li>Kiểm tra quy định có khác nhau giữa giai đoạn đánh giá và giai đoạn đã funded hay không, vì một số sàn siết chặt hơn ở giai đoạn funded.</li>
+  </ul>
+
+  <p>Xem thêm: <a href="consistency-rule-la-gi.html">Consistency Rule Là Gì?</a> · <a href="news-trading-la-gi.html">News Trading Trong Prop Trading Là Gì?</a> · <a href="drawdown-la-gi.html">Drawdown Trong Prop Trading Là Gì?</a> · <a href="reviews.html">Danh sách đánh giá sàn quỹ tại PropVerdict</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Nội dung đang được xây dựng.</p>
+  </div>
+</footer>
+</body>
+</html>
