@@ -296,4 +296,28 @@
     <loc>https://propverdict.io/en/ea-robots-prop-trading-explained.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://propverdict.io/soft-breach-vs-hard-breach-la-gi.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/soft-breach-vs-hard-breach-explained.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/hedging-prop-trading-la-gi.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/hedging-rule-explained.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/lot-size-limit-la-gi.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://propverdict.io/en/lot-size-limit-explained.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
