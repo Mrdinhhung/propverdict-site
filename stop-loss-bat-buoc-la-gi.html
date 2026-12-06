@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stop Loss Bắt Buộc (Mandatory Stop Loss) Trong Prop Trading Là Gì? (2026) | PropVerdict</title>
+<meta name="description" content="Stop loss bắt buộc là gì, vì sao một số sàn quỹ yêu cầu đặt SL cho mọi lệnh, hậu quả khi vi phạm, và cách kiểm tra quy tắc này trước khi mua challenge.">
+<link rel="canonical" href="https://propverdict.io/stop-loss-bat-buoc-la-gi.html">
+<link rel="alternate" hreflang="vi" href="https://propverdict.io/stop-loss-bat-buoc-la-gi.html">
+<link rel="alternate" hreflang="en" href="https://propverdict.io/en/mandatory-stop-loss-explained.html">
+<link rel="alternate" hreflang="x-default" href="https://propverdict.io/stop-loss-bat-buoc-la-gi.html">
+<link rel="icon" href="/images/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Stop Loss Bắt Buộc (Mandatory Stop Loss) Trong Prop Trading Là Gì?",
+  "author": { "@type": "Organization", "name": "PropVerdict" },
+  "publisher": { "@type": "Organization", "name": "PropVerdict" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Stop loss bắt buộc khác gì stop loss khuyến nghị?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Stop loss bắt buộc là một quy tắc chính thức: nếu mở lệnh mà không đặt SL (hoặc không đặt trong một khoảng thời gian quy định), hệ thống/sàn có thể tự đóng lệnh, trừ điểm vi phạm hoặc fail tài khoản. Stop loss khuyến nghị chỉ là lời khuyên quản trị rủi ro, không bị phạt nếu không tuân theo." }
+    },
+    {
+      "@type": "Question",
+      "name": "Không đặt stop loss ở sàn có quy tắc bắt buộc thì bị gì?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tùy sàn: có thể bị đóng lệnh tự động, bị tính là vi phạm quy tắc giao dịch (có thể dẫn tới fail challenge hoặc đóng tài khoản funded), hoặc bị từ chối thanh toán payout nếu phát hiện vi phạm trong quá trình review." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Prop<span>Verdict</span></a>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="reviews.html">Đánh giá sàn quỹ</a>
+      <a href="prop-trading-la-gi.html">Kiến thức</a>
+      <a href="index.html#about">Giới thiệu</a>
+      <a href="/en/mandatory-stop-loss-explained.html" class="lang-switch" onclick="localStorage.setItem('pv_lang','en')">EN</a>
+    </nav>
+  </div>
+</header>
+
+<article class="container review">
+  <h1>Stop Loss Bắt Buộc (Mandatory Stop Loss) Trong Prop Trading Là Gì?</h1>
+  <p class="muted">Cập nhật: 6/12/2026 · PropVerdict</p>
+
+  <p><strong>Stop loss bắt buộc</strong> (mandatory/compulsory stop loss) là quy tắc một số sàn quỹ áp dụng, yêu cầu trader phải đặt mức cắt lỗ (SL) cho mọi lệnh giao dịch, thường trong một khoảng thời gian cố định sau khi khớp lệnh (ví dụ vài giây tới vài phút). Đây không phải là lời khuyên quản trị rủi ro thông thường — ở những sàn áp dụng, đây là một điều khoản chính thức có thể dẫn tới vi phạm hoặc fail tài khoản nếu không tuân theo.</p>
+
+  <h2>Vì sao sàn quỹ áp dụng quy tắc này</h2>
+  <ul>
+    <li><strong>Bảo vệ vốn mô phỏng:</strong> dù vốn trên tài khoản challenge/funded là mô phỏng, sàn quỹ vẫn phải trả reward/payout từ nguồn tiền thật của mình nếu trader có lãi — một lệnh không có SL "cháy" mạnh có thể khiến sàn phải gánh rủi ro vận hành lớn hơn dự tính.</li>
+    <li><strong>Giới hạn rủi ro hệ thống:</strong> khi quản lý hàng nghìn tài khoản cùng lúc, sàn cần đảm bảo không tài khoản nào có thể gây lỗ vượt xa daily loss limit/max drawdown chỉ vì một lệnh để trôi không kiểm soát qua đêm hoặc qua tin tức lớn.</li>
+    <li><strong>Khuyến khích kỷ luật giao dịch:</strong> một số sàn xem đây là tiêu chí đánh giá tư duy quản trị rủi ro của trader trước khi cấp vốn funded thật.</li>
+  </ul>
+
+  <h2>Các dạng quy tắc stop loss bắt buộc phổ biến</h2>
+  <ul>
+    <li><strong>Bắt buộc tuyệt đối:</strong> mọi lệnh phải có SL ngay khi mở, nếu không hệ thống tự đóng lệnh hoặc tính là vi phạm.</li>
+    <li><strong>Bắt buộc có thời hạn:</strong> cho phép mở lệnh không SL trong một khoảng thời gian ngắn (vài giây đến vài phút), sau đó phải đặt SL, nếu không sẽ bị đóng lệnh hoặc phạt.</li>
+    <li><strong>Không bắt buộc nhưng ảnh hưởng gián tiếp:</strong> nhiều sàn không yêu cầu SL trực tiếp, nhưng daily loss limit/max drawdown chặt khiến việc không đặt SL trở thành rủi ro tự hủy tài khoản — về bản chất vẫn cần quản trị rủi ro chặt như có quy tắc bắt buộc.</li>
+  </ul>
+
+  <h2>Hệ quả khi vi phạm</h2>
+  <p>Tùy chính sách từng sàn, vi phạm quy tắc stop loss bắt buộc có thể dẫn tới: lệnh bị đóng tự động ngay khi phát hiện, tính là một vi phạm quy tắc giao dịch (cộng dồn có thể dẫn tới fail challenge hoặc đóng tài khoản funded), hoặc nặng hơn là bị từ chối thanh toán payout nếu vi phạm được phát hiện trong quá trình review trước khi rút tiền — đây là lý do nhiều trader tưởng đã "qua" challenge vẫn bị từ chối payout vào bước cuối.</p>
+
+  <h2>Cách kiểm tra trước khi mua challenge</h2>
+  <p>Trước khi đăng ký bất kỳ sàn quỹ nào, nên xác minh rõ: sàn có áp dụng stop loss bắt buộc hay không, nếu có thì thời hạn đặt SL sau khi mở lệnh là bao lâu, quy tắc có khác nhau giữa giai đoạn challenge và funded hay không, và việc dùng EA/bot tự động đặt SL có được công nhận là tuân thủ quy tắc không. Những chi tiết này thường nằm trong trang Rules/FAQ chính thức của từng sàn — PropVerdict khuyến nghị đọc trực tiếp thay vì suy đoán từ nội dung marketing.</p>
+
+  <p>Xem thêm: <a href="daily-loss-limit-la-gi.html">Daily Loss Limit Là Gì?</a> · <a href="hedging-prop-trading-la-gi.html">Hedging Trong Prop Trading Là Gì?</a> · <a href="loi-thuong-gap-fail-challenge.html">7 Lỗi Thường Gặp Khiến Trader Fail Challenge</a> · <a href="trailing-drawdown-la-gi.html">Trailing Drawdown Là Gì?</a> · <a href="reviews.html">Danh sách đánh giá sàn quỹ tại PropVerdict</a>.</p>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 PropVerdict. Nội dung đang được xây dựng.</p>
+  </div>
+</footer>
+</body>
+</html>
